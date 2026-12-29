@@ -17,10 +17,10 @@
   <h1>Privacy policy</h1>
   <p class="date">Last updated <time datetime="2026-12-29">December 29, 2026</time></p>
 
-  <p class="short">What you enter in Money Win stays on your phone. We don’t collect it, sell it or use it for advertising.</p>
+  <p class="short">What you enter in Money Win stays on your phone. We don’t collect it, sell it or use it for advertising. If you choose to link a bank, our server keeps only what the connection needs.</p>
 
   <h2>What the app saves</h2>
-  <p>Money Win saves what you type in: account names and balances, debts, paychecks, bills, your budget, transactions, check-ins and your answers during setup. It’s all kept in a database on your phone. There’s no Money Win account to create, and we can’t see any of it.</p>
+  <p>Money Win saves what you type in: account names and balances, debts, paychecks, bills, your budget, transactions, check-ins and your answers during setup. It’s all kept in a database on your phone. There’s no Money Win account to create, and we can’t see what you type in.</p>
   <p>The app never asks for account numbers. A name like “Checking” is enough.</p>
   <p>If you back up your phone, for example with iCloud or Google, that backup may include the app’s data. Your phone’s settings and your backup provider’s privacy policy cover that copy.</p>
 
@@ -36,19 +36,27 @@
   </ul>
 
   <h2>If you link a bank</h2>
-  <p>Bank linking isn’t in the app yet. It’s planned as an optional part of Money Win Plus, a paid upgrade. The app will keep working without it, and nothing below applies unless you choose to link a bank.</p>
+  <p>Linking a bank is optional and still being tested, so most versions of the app don’t have it. Nothing in this section applies unless you choose to link a bank.</p>
+  <p>A company called Plaid makes the connection. You sign in to your bank on Plaid’s screens, so the app and our server never see your bank password. Plaid gets your account details, balances, transactions and loan details from your bank, and may ask for your phone number, which you can skip. <a href="https://plaid.com/legal/">Plaid’s own privacy policy</a> covers how it handles your information.</p>
+  <p><strong>What our server stores.</strong> Only these five things, for each bank you link:</p>
   <ul>
-    <li>A company called Plaid makes the connection. It provides your balances, transactions and loan details. <a href="https://plaid.com/legal/">Plaid’s own privacy policy</a> covers how it handles your information.</li>
-    <li>Our server does two things only: it exchanges the tokens (digital keys) that keep the connection working, and it fetches updates for your phone.</li>
-    <li>Nothing from your bank is sold or used for advertising.</li>
+    <li>a random user id for your phone, with no name, email or phone number</li>
+    <li>Plaid’s id for the connection</li>
+    <li>the bank’s name</li>
+    <li>the access token, a digital key that lets us ask Plaid for updates, stored encrypted</li>
+    <li>a bookmark that marks the last update your phone received</li>
   </ul>
-  <p>We’ll update this policy with the details before bank linking launches.</p>
+  <p><strong>What our server doesn’t store.</strong> Your transactions, balances, account names, the last digits of your accounts, and loan details pass through our server on their way to your phone. We don’t save them there.</p>
+  <p>Our server runs on Supabase, a hosting company. To run and protect the service, Supabase also records when your phone’s random id was created and last used, and keeps technical logs that can include your IP address and device type. See <a href="https://supabase.com/privacy">Supabase’s privacy policy</a>.</p>
+  <p><strong>On your phone.</strong> The app saves what comes from your bank with the rest of your data: transactions, balances, account names, the last digits of each account, and loan rates and payments. They’re included in Export my data.</p>
+  <p><strong>Stopping.</strong> “Disconnect”, under Banks on the Me tab, ends the connection at Plaid and deletes that bank from our server. Disconnecting your last bank also deletes your phone’s random id. Transactions already on your phone stay there. If you delete the app without disconnecting first, those five things stay on our server, so disconnect first or email us.</p>
+  <p>Nothing from your bank is sold or used for advertising.</p>
 
   <h2>Export or delete your data</h2>
   <p>Both are on the Me tab, under Privacy.</p>
   <ul>
     <li><strong>Export my data</strong> makes one file with everything you’ve saved, and you choose where it goes. The file isn’t locked, so anyone who gets it can read it.</li>
-    <li><strong>Delete all data</strong> erases everything the app has saved on your phone. It can’t be undone. It doesn’t remove files you’ve exported, phone backups, or the check-in event in your calendar, so delete those yourself.</li>
+    <li><strong>Delete all data</strong> erases everything the app has saved on your phone. If you’ve linked a bank, it also ends the connection and deletes what our server stores about it. It can’t be undone. It doesn’t remove files you’ve exported, phone backups, or the check-in event in your calendar, so delete those yourself.</li>
   </ul>
 
   <h2>This website</h2>
